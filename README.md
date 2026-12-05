@@ -1,4 +1,4 @@
-# 🪔 Diwali Sales Analysis Using Python
+# 🛒 E-commerce Sales Analysis Using Python
 
 ## 📌 Project Overview
 This project performs Exploratory Data Analysis (EDA) on Diwali sales data using Python.  
@@ -137,6 +137,6 @@ Through this project, I learned:
 
 # ⭐ Conclusion
 
-This project helped analyze customer purchasing behavior during Diwali sales using Python EDA techniques.  
+This E-commerce Sales Analysis project uses the Diwali sales dataset to analyze customer purchasing behavior with Python EDA techniques.  
 The analysis identified important customer segments, top-performing states, and high-demand product categories that can help businesses improve marketing and sales strategies.
 
